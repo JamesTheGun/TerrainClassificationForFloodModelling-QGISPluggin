@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/terrain_classification_for_flood_modelling" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
